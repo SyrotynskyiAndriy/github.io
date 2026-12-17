@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Політика конфіденційності застосунку PowMr щодо даних Google.">
+  <title>Політика конфіденційності · PowMr</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, sans-serif;
+      --background: #f1f5f7;
+      --surface: #ffffff;
+      --line: #c9d5dd;
+      --text: #192630;
+      --muted: #425464;
+      --link: #006655;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #121923;
+        --surface: #192330;
+        --line: #334255;
+        --text: #eef4f9;
+        --muted: #b4c4d2;
+        --link: #8ae4cb;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-size: 1rem;
+      line-height: 1.65;
+      overflow-wrap: anywhere;
+    }
+
+    main {
+      width: min(45rem, calc(100% - 2rem));
+      margin: clamp(1rem, 7vw, 4rem) auto;
+      padding: clamp(1rem, 5vw, 2.5rem);
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+      background: var(--surface);
+    }
+
+    h1, h2 { line-height: 1.2; }
+    h1 { margin: 0 0 1rem; font-size: 2rem; }
+    h2 { margin: 1.65em 0 0.45em; font-size: 1.2rem; }
+    p { margin: 0 0 0.9em; color: var(--muted); }
+    a { color: var(--link); text-underline-offset: 0.18em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    nav { margin: 0 0 1rem; }
+    main > :last-child, section > :last-child { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Навігація"><a href="./">PowMr</a></nav>
+    <h1>Політика конфіденційності</h1>
+    <p>Ця політика описує, як застосунок PowMr обробляє дані Google.</p>
+
+    <section aria-labelledby="access">
+      <h2 id="access">Доступ до Google Drive</h2>
+      <p>Ви надаєте доступ за згодою через Google. Застосунок використовує дозвіл <code>drive.file</code> лише для створення, оновлення та відновлення своїх резервних копій у вашому Google Drive.</p>
+    </section>
+
+    <section aria-labelledby="storage">
+      <h2 id="storage">Зберігання й передавання даних</h2>
+      <p>Резервні копії зберігаються у вашому Google Drive. Дані авторизації зберігаються в локальному сховищі застосунку. PowMr не продає дані Google і не передає їх розробнику чи рекламним сервісам.</p>
+      <p>PowMr дотримується правил щодо даних користувачів Google API, зокрема вимог обмеженого використання. <a href="https://developers.google.com/terms/api-services-user-data-policy">Правила Google API</a></p>
+    </section>
+
+    <section aria-labelledby="removal">
+      <h2 id="removal">Відкликання доступу та видалення</h2>
+      <p>Щоб прибрати збережену авторизацію з пристрою, від’єднайте Google Drive у PowMr. Щоб відкликати дозвіл, видаліть доступ PowMr у налаштуваннях облікового запису Google. Створені копії можна видалити окремо у своєму Google Drive.</p>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">Зв’язок</h2>
+      <p>Для запитань про конфіденційність використовуйте адресу підтримки, вказану на екрані авторизації Google.</p>
+    </section>
+  </main>
+</body>
+</html>
